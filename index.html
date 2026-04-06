@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mr Chips – Notting Hill's freshest chips. Classic chips, halloumi fries, sweet potato and more. Find us at Portobello Market or book us for your wedding, festival or event.">
+  <title>Mr Chips | Notting Hill's Finest Chips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mr">Mr</span><span class="nav__logo-chips">Chips</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav__cta">Book Now</a></li>
+      </ul>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="mobileClose" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#menu" class="mobile-link">Menu</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#catering" class="mobile-link">Catering</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#contact" class="mobile-link">Book Now</a></li>
+    </ul>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="images/food-spread.jpg" alt="Mr Chips food spread" class="hero__img">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Portobello Market · Notting Hill</p>
+      <h1 class="hero__title">
+        <span class="hero__title-mr">MR</span>
+        <span class="hero__title-chips">CHIPS</span>
+      </h1>
+      <p class="hero__tagline">Crispy. Golden. Legendary.</p>
+      <p class="hero__sub">Fresh potato chips, halloumi fries & sweet potato — straight from the heart of Notting Hill since 2018.</p>
+      <div class="hero__ctas">
+        <a href="#menu" class="btn btn--primary">View Menu</a>
+        <a href="#contact" class="btn btn--outline">Book Catering</a>
+      </div>
+    </div>
+    <a href="#marquee" class="hero__scroll" aria-label="Scroll down">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ======================== MARQUEE STRIP ======================== -->
+  <div class="marquee-strip" id="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>CLASSIC CHIPS</span><span class="dot">★</span>
+        <span>HALLOUMI FRIES</span><span class="dot">★</span>
+        <span>SWEET POTATO</span><span class="dot">★</span>
+        <span>SOUTHERN FRIED CHICKEN</span><span class="dot">★</span>
+        <span>TRUFFLE MAYO</span><span class="dot">★</span>
+        <span>WHISKEY SAUCE</span><span class="dot">★</span>
+        <span>PORTOBELLO MARKET</span><span class="dot">★</span>
+        <span>FESTIVAL CATERING</span><span class="dot">★</span>
+        <span>WEDDING CATERING</span><span class="dot">★</span>
+        <span>CLASSIC CHIPS</span><span class="dot">★</span>
+        <span>HALLOUMI FRIES</span><span class="dot">★</span>
+        <span>SWEET POTATO</span><span class="dot">★</span>
+        <span>SOUTHERN FRIED CHICKEN</span><span class="dot">★</span>
+        <span>TRUFFLE MAYO</span><span class="dot">★</span>
+        <span>WHISKEY SAUCE</span><span class="dot">★</span>
+        <span>PORTOBELLO MARKET</span><span class="dot">★</span>
+        <span>FESTIVAL CATERING</span><span class="dot">★</span>
+        <span>WEDDING CATERING</span><span class="dot">★</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image fade-in">
+          <div class="about__img-wrap">
+            <!-- Replace with Danilo portrait photo when available -->
+            <div class="about__img-placeholder">
+              <div class="about__img-placeholder-inner">
+                <span class="about__img-placeholder-icon">👨‍🍳</span>
+                <span>Danilo's photo<br>coming soon</span>
+              </div>
+            </div>
+            <div class="about__badge">
+              <span>Since</span>
+              <strong>2018</strong>
+            </div>
+            <div class="about__badge-location">
+              <span>📍 Notting Hill</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__text fade-in">
+          <span class="section-label">The Man Behind The Stall</span>
+          <h2 class="section-title">Meet Danilo</h2>
+          <p class="about__intro">You'll spot him a mile off — bandana on, apron dusted with seasoning, grinning behind the counter. That's Danilo, and he's been feeding Notting Hill since 2018.</p>
+          <p>What started as a single stall at Portobello Market has grown into a beloved institution on one of London's most iconic streets. Danilo's philosophy is simple: use the freshest potatoes, fry them right, and serve every customer like they're already a regular.</p>
+          <p>Two market stalls. One restaurant. Hundreds of weddings, festivals and events. And always that same boundless energy that somehow makes the food taste even better.</p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <strong>2018</strong>
+              <span>Est.</span>
+            </div>
+            <div class="about__stat">
+              <strong>2</strong>
+              <span>Market Stalls</span>
+            </div>
+            <div class="about__stat">
+              <strong>100+</strong>
+              <span>Events Catered</span>
+            </div>
+            <div class="about__stat">
+              <strong>5★</strong>
+              <span>Google Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== MENU ======================== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">What We're Cooking</span>
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-sub">Fresh ingredients, bold flavours — no shortcuts, ever.</p>
+      </div>
+
+      <div class="menu__tabs fade-in">
+        <button class="menu__tab active" data-filter="all">All</button>
+        <button class="menu__tab" data-filter="chips">Chips &amp; Fries</button>
+        <button class="menu__tab" data-filter="combos">Combos</button>
+        <button class="menu__tab" data-filter="chicken">Chicken</button>
+        <button class="menu__tab" data-filter="extras">Sauces</button>
+      </div>
+
+      <div class="menu__grid">
+
+        <!-- Classic Chips -->
+        <article class="menu-card fade-in" data-category="chips">
+          <div class="menu-card__img menu-card__img--chips">
+            <!-- Replace: classic potato chips close-up shot -->
+            <div class="menu-card__img-fallback">🍟</div>
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Chips &amp; Fries</span>
+            <h3 class="menu-card__name">Classic Chips</h3>
+            <p class="menu-card__desc">Golden, crispy potato chips seasoned to perfection. Our signature since day one.</p>
+            <div class="menu-card__prices">
+              <span>Small <strong>£5</strong></span>
+              <span>Large <strong>£6</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sweet Potato -->
+        <article class="menu-card fade-in" data-category="chips">
+          <div class="menu-card__img menu-card__img--sweet">
+            <!-- Replace: sweet potato fries shot -->
+            <div class="menu-card__img-fallback">🍠</div>
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Chips &amp; Fries</span>
+            <h3 class="menu-card__name">Sweet Potato Fries</h3>
+            <p class="menu-card__desc">Organic sweet potato fries — naturally sweeter, beautifully crispy.</p>
+            <div class="menu-card__prices">
+              <span>Small <strong>£6</strong></span>
+              <span>Large <strong>£7</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Halloumi Fries — Featured -->
+        <article class="menu-card menu-card--featured fade-in" data-category="chips">
+          <div class="menu-card__img">
+            <img src="images/halloumi-fries.jpg" alt="Halloumi Fries" loading="lazy">
+            <span class="menu-card__badge">Fan Favourite</span>
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Chips &amp; Fries</span>
+            <h3 class="menu-card__name">Halloumi Fries</h3>
+            <p class="menu-card__desc">Original halloumi made with cow, sheep and goat milk. Crispy outside, melty inside.</p>
+            <div class="menu-card__prices">
+              <span>8 pcs <strong>£7</strong></span>
+              <span>12 pcs <strong>£10</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Southern Fried Chicken -->
+        <article class="menu-card fade-in" data-category="chicken">
+          <div class="menu-card__img menu-card__img--chicken">
+            <!-- Replace: southern fried chicken shot -->
+            <div class="menu-card__img-fallback">🍗</div>
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Chicken</span>
+            <h3 class="menu-card__name">Southern Fried Chicken</h3>
+            <p class="menu-card__desc">Tender, juicy fillet coated in our secret spiced crumb. Properly addictive.</p>
+            <div class="menu-card__prices">
+              <span>5 pcs <strong>£7</strong></span>
+              <span>10 pcs <strong>£10</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Halloumi Combo -->
+        <article class="menu-card fade-in" data-category="combos">
+          <div class="menu-card__img">
+            <img src="images/loaded-fries.jpg" alt="Halloumi Combo" loading="lazy">
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Combos</span>
+            <h3 class="menu-card__name">Halloumi Combo</h3>
+            <p class="menu-card__desc">Halloumi fries with your choice of classic chips or sweet potato. The full experience.</p>
+            <div class="menu-card__prices">
+              <span>+ Chips <strong>£9</strong></span>
+              <span>+ Sweet Potato <strong>£10</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chicken Combo -->
+        <article class="menu-card fade-in" data-category="combos">
+          <div class="menu-card__img">
+            <img src="images/burger.webp" alt="Chicken Combo" loading="lazy">
+          </div>
+          <div class="menu-card__body">
+            <span class="menu-card__tag">Combos</span>
+            <h3 class="menu-card__name">Chicken Combo</h3>
+            <p class="menu-card__desc">Southern fried chicken with classic chips or sweet potato fries. A proper meal.</p>
+            <div class="menu-card__prices">
+              <span>+ Chips <strong>£9</strong></span>
+              <span>+ Sweet Potato <strong>£10</strong></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Sauces & Extras -->
+      <div class="menu__sauces fade-in">
+        <div class="menu__sauces-inner">
+          <div class="menu__sauces-col">
+            <h3>Signature Sauces</h3>
+            <p>Included with every order</p>
+            <div class="sauces-grid">
+              <span class="sauce">Onion</span>
+              <span class="sauce">Garlic</span>
+              <span class="sauce">BBQ</span>
+              <span class="sauce">Spicy</span>
+              <span class="sauce">Ketchup</span>
+              <span class="sauce">Mayo</span>
+            </div>
+          </div>
+          <div class="menu__sauces-divider"></div>
+          <div class="menu__sauces-col">
+            <h3>Premium Add-ons</h3>
+            <p>Upgrade your order</p>
+            <div class="extras-grid">
+              <span class="extra">Truffle Mayo <strong>+£1</strong></span>
+              <span class="extra">Whiskey Mayo <strong>+£1</strong></span>
+              <span class="extra">Special Gravy <strong>+£1</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================== CATERING ======================== -->
+  <section class="catering" id="catering">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label section-label--light">We Go Where The Party Is</span>
+        <h2 class="section-title section-title--light">Catering &amp; Events</h2>
+        <p class="section-sub section-sub--light">From market mornings to festival stages — we bring the chips to you.</p>
+      </div>
+      <div class="catering__grid">
+        <div class="service-card fade-in">
+          <div class="service-card__icon">🛒</div>
+          <h3>Portobello Market</h3>
+          <p>Find us at our stalls in the heart of Portobello Road every Thursday–Sunday. Walk up, order up, dig in.</p>
+          <p class="service-card__detail">Thu–Sun · Notting Hill, London</p>
+        </div>
+        <div class="service-card service-card--highlight fade-in">
+          <div class="service-card__icon">🎪</div>
+          <h3>Festival Catering</h3>
+          <p>We thrive in the festival environment. Fast service, massive portions, and energy that matches the crowd. Perfect fit.</p>
+          <p class="service-card__detail">Contact us to discuss your event →</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">💍</div>
+          <h3>Wedding Catering</h3>
+          <p>Make your big day unforgettable with a street food twist. Danilo's chips are the talk of every reception.</p>
+          <p class="service-card__detail">Bespoke menus available</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">🎉</div>
+          <h3>Private Events</h3>
+          <p>Birthday, anniversary, corporate do, house party — we cater for any gathering, big or small.</p>
+          <p class="service-card__detail">Min. 20 guests</p>
+        </div>
+      </div>
+      <div class="catering__cta fade-in">
+        <p>Got an event coming up?</p>
+        <a href="#contact" class="btn btn--primary">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== GALLERY ======================== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Straight From The Stall</span>
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-sub">The food speaks for itself.</p>
+      </div>
+      <div class="gallery__grid fade-in">
+        <div class="gallery-item gallery-item--large">
+          <img src="images/food-spread.jpg" alt="Mr Chips food spread" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/halloumi-fries.jpg" alt="Halloumi fries" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/breakfast-smash.jpg" alt="Smash burger" loading="lazy">
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="images/food-spread-2.webp" alt="Food spread" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/loaded-fries.jpg" alt="Loaded fries" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Don't Take Our Word For It</span>
+        <h2 class="section-title">What People Say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"The halloumi fries are absolutely incredible. I've dragged everyone I know to this stall. Worth every penny and the queue — always worth the queue."</p>
+          <div class="testimonial-card__author">
+            <strong>Sarah M.</strong>
+            <span>Google Review ·  5 stars</span>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Danilo catered our wedding and it was hands-down the best decision we made. Every single guest raved about the chips. An absolute legend."</p>
+          <div class="testimonial-card__author">
+            <strong>James &amp; Priya K.</strong>
+            <span>Wedding Catering · 5 stars</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"We had Mr Chips at our festival for the second year running. The crowd goes wild every time the stall opens. Non-stop queues from open to close."</p>
+          <div class="testimonial-card__author">
+            <strong>Tom H.</strong>
+            <span>Festival Organiser · 5 stars</span>
+          </div>
+        </div>
+      </div>
+      <!-- TODO: Replace placeholder testimonials with real Google reviews once scraped -->
+      <p class="testimonials__note fade-in">★ Rated 5 stars on Google · <a href="https://mrchipsuk.com" target="_blank" rel="noopener noreferrer">See all reviews</a></p>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info fade-in">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Book Danilo</h2>
+          <p>Whether it's a market visit or a full event catering package, we'd love to hear from you. Fill in the form and we'll get back to you fast.</p>
+          <ul class="contact__details">
+            <li>
+              <span class="contact__icon">📍</span>
+              <div>
+                <strong>Find Us</strong>
+                <p>Portobello Road Market, Notting Hill, London<br>Thursday – Sunday</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">📞</span>
+              <div>
+                <strong>Call / WhatsApp</strong>
+                <p><a href="tel:+447867850713">+44 786 785 0713</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:danilo@mrchipslondon.co.uk">danilo@mrchipslondon.co.uk</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon">🕐</span>
+              <div>
+                <strong>Market Hours</strong>
+                <p>Thursday – Sunday<br>Market opening times</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="contact__form-wrap fade-in">
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Sarah Johnson" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="sarah@example.com" required autocomplete="email">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="type">Enquiry Type</label>
+                <select id="type" name="type" required>
+                  <option value="">Select one...</option>
+                  <option value="festival">Festival Catering</option>
+                  <option value="wedding">Wedding Catering</option>
+                  <option value="private">Private Event</option>
+                  <option value="other">General Enquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">Event Date</label>
+                <input type="date" id="date" name="date" autocomplete="off">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Us About Your Event</label>
+              <textarea id="message" name="message" rows="5" placeholder="Number of guests, location, any dietary requirements..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Send Enquiry 🍟</button>
+            <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon. 🎉</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">
+            <span class="nav__logo-mr">Mr</span><span class="nav__logo-chips">Chips</span>
+          </a>
+          <p>Notting Hill's finest chips since 2018. Find us at Portobello Market or book us for your next event.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Danilo</a></li>
+            <li><a href="#catering">Catering</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer__info">
+          <h4>Find Us</h4>
+          <p>Portobello Road Market<br>Notting Hill, London</p>
+          <p><strong>Thu – Sun</strong><br>Market opening hours</p>
+          <p><a href="tel:+447867850713">+44 786 785 0713</a></p>
+          <p><a href="mailto:danilo@mrchipslondon.co.uk">danilo@mrchipslondon.co.uk</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Mr Chips London. All rights reserved.</p>
+        <p>Built by <a href="https://a.dev" target="_blank" rel="noopener">a.dev</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
